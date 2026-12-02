@@ -14,7 +14,7 @@ Method: Heat oven to 175°C (350°F); grease a 23x13 cm (9x5 in) loaf pan. Cream
 
 Variations: (1) Walnut-choc — add 100 g chopped walnuts and 100 g dark chocolate chips. (2) Brown-butter spice — brown the butter first, then add 1 tsp cinnamon and a pinch of nutmeg.
 
-Tips: (1) Moist crumb — use blackened, soft bananas; underripe fruit dries the loaf. (2) Even rise — stop mixing once the flour disappears; overmixing makes it dense and sunken. (3) Bold banana flavour — rest 10 minutes in the pan, then cool fully; flavour deepens as it rests, for a moist, fragrant crumb."""
+Tips: (1) Moist crumb — use blackened, soft bananas; underripe fruit dries the loaf. (2) Even rise — stop mixing once the flour disappears; overmixing makes it dense and sunken. (3) Bold banana flavour — rest 10 minutes in the pan, then cool fully; flavour deepens as it rests, for a moist, caramel-scented crumb."""
 
 
 def main() -> None:
